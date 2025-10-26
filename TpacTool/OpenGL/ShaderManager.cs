@@ -3,6 +3,7 @@ using System.Runtime.InteropServices;
 using System.Windows;
 using OpenTK;
 using OpenTK.Graphics.OpenGL4;
+using OpenTK.Mathematics;
 using static OpenTK.Graphics.OpenGL4.GL;
 
 namespace TpacTool

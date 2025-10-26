@@ -4,6 +4,7 @@ using OpenTK;
 using TpacTool.Lib;
 using TpacTool.Properties;
 using GalaSoft.MvvmLight;
+using OpenTK.Mathematics;
 
 namespace TpacTool
 {

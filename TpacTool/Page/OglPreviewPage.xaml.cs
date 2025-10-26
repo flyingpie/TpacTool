@@ -29,6 +29,7 @@ using System.Drawing;
 using Point = System.Windows.Point;
 using OpenTK.Platform;
 using System.Windows.Interop;
+using OpenTK.Mathematics;
 
 namespace TpacTool
 {
@@ -519,8 +520,8 @@ namespace TpacTool
 				MajorVersion = 4,
 				MinorVersion = 2,
 				RenderContinuously = true,
-				GraphicsProfile = OpenTK.Graphics.OpenGL.ContextProfileMask.ContextCoreProfileBit,
-				GraphicsContextFlags = GraphicsContextFlags.ForwardCompatible,
+				//GraphicsProfile = OpenTK.Graphics.OpenGL.ContextProfileMask.ContextCoreProfileBit,
+				//GraphicsContextFlags = GraphicsContextFlags.ForwardCompatible,
 			};
 
 			OpenTkControl.Start(settings);

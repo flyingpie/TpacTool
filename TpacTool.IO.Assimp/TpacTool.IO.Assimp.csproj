@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
  <PropertyGroup>
-		<TargetFrameworks>netstandard2.0;net472</TargetFrameworks>
+		<TargetFrameworks>net8.0</TargetFrameworks>
 		<Company />
 		<Authors>szszss</Authors>
 		<Copyright>Copyright © 2020</Copyright>
@@ -31,7 +31,7 @@
 	</PropertyGroup>
 	
 	<ItemGroup>
-		<PackageReference Include="JetBrains.Annotations" Version="2019.1.3">
+		<PackageReference Include="JetBrains.Annotations" Version="2025.2.2">
 			<PrivateAssets>all</PrivateAssets>
 		</PackageReference>	
 	</ItemGroup>

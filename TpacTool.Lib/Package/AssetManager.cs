@@ -227,7 +227,8 @@ namespace TpacTool.Lib
 			}
 
 			result = null;
-			return false;
+			result = _assetLookup.Values.OfType<T>().FirstOrDefault();
+			return result != null;
 		}
 
 		public void SetAsDefaultGlobalResolver()

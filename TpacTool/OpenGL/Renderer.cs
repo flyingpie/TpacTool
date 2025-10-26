@@ -8,6 +8,7 @@ using TpacTool.Lib;
 using static OpenTK.Graphics.OpenGL4.GL;
 using RenderbufferStorage = OpenTK.Graphics.OpenGL4.RenderbufferStorage;
 using System.Windows.Controls;
+using OpenTK.Mathematics;
 
 namespace TpacTool
 {
@@ -35,7 +36,7 @@ namespace TpacTool
 		public const float CAM_MOUSEMOVE_INERTIA_THRESHOLD = 2;
 
 		public const int MSAA_SAMPLES = 4;
-		
+
 		private Matrix4 _projectionMatrix;
 		private int _controlWidth, _controlHeight;
 		private double _cameraYaw;
