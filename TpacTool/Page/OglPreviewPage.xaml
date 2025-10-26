@@ -17,8 +17,10 @@
         <Binding Path="OglPreview" Source="{StaticResource Locator}"/>
     </Page.DataContext>
     <Grid>
+        <!--
         <glWpfControl:GLWpfControl 
             x:Name="OpenTkControl" Ready="OpenTkControl_Ready" Render="OpenTkControl_Render" SizeChanged="OpenTkControl_SizeChanged" Margin="0,0,0,26" MouseDown="OpenTkControl_MouseDown" MouseWheel="OpenTkControl_MouseWheel"/>
+        -->
         <StackPanel Orientation="Horizontal" Visibility="{Binding IsModelMode, Mode=OneWay, Converter={StaticResource BooleanVisibilityConverter}}" VerticalAlignment="Bottom" Height="26" ScrollViewer.VerticalScrollBarVisibility="Disabled" Background="{DynamicResource {x:Static SystemColors.MenuBarBrushKey}}">
             <TextBlock Text="{x:Static loc:Resources.Preview_Lights}" VerticalAlignment="Center" Margin="5,0,0,0" ToolTip="{x:Static loc:Resources.Preview_Lights_Tooltip}"/>
             <ComboBox VerticalAlignment="Center" Margin="3,0,0,0" ItemsSource="{Binding LightModeItems, Mode=OneWay}" SelectedIndex="{Binding LightMode, Mode=TwoWay}" ToolTip="{x:Static loc:Resources.Preview_Lights_Tooltip}"/>

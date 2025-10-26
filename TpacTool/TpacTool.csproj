@@ -22,13 +22,13 @@
     <!--<PublishSingleFile>false</PublishSingleFile>-->
     <!--<IncludeNativeLibrariesInSingleFile>true</IncludeNativeLibrariesInSingleFile>-->
     <!--<IncludeSymbolsInSingleFile>true</IncludeSymbolsInSingleFile>-->
-    <DebugType>embedded</DebugType>
+    <!--<DebugType>embedded</DebugType>-->
     <!--<PublishTrimmed>false</PublishTrimmed>-->
     <!--<PublishMode>Link</PublishMode>-->
     <!--<UseAppHost>true</UseAppHost>-->
   </PropertyGroup>
 
-  <Import Project="AfterBuild.targets" />
+  <!--<Import Project="AfterBuild.targets" />-->
 
 	<ItemGroup>
 		<PackageReference Include="AssimpNet">
@@ -95,7 +95,7 @@
 
   <ItemGroup>
     <None Update="Properties\Settings.settings">
-      <Generator>SettingsSingleFileGenerator</Generator>
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
   </ItemGroup>

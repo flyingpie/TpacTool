@@ -515,24 +515,24 @@ namespace TpacTool
 				Mode = BindingMode.OneWay
 			});
 
-			var settings = new GLWpfControlSettings
-			{
-				MajorVersion = 4,
-				MinorVersion = 2,
-				RenderContinuously = true,
-				//GraphicsProfile = OpenTK.Graphics.OpenGL.ContextProfileMask.ContextCoreProfileBit,
-				//GraphicsContextFlags = GraphicsContextFlags.ForwardCompatible,
-			};
+			//var settings = new GLWpfControlSettings
+			//{
+			//	MajorVersion = 4,
+			//	MinorVersion = 2,
+			//	RenderContinuously = true,
+			//	//GraphicsProfile = OpenTK.Graphics.OpenGL.ContextProfileMask.ContextCoreProfileBit,
+			//	//GraphicsContextFlags = GraphicsContextFlags.ForwardCompatible,
+			//};
 
-			OpenTkControl.Start(settings);
+			//OpenTkControl.Start(settings);
 		}
 
 		private void OpenTkControl_Ready()
 		{
 			if (_renderer == null)
 			{
-				_renderer = new Renderer(OpenTkControl);
-				_renderer.Ready();
+				//_renderer = new Renderer(OpenTkControl);
+				//_renderer.Ready();
 			}
 		}
 
